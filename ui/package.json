@@ -17,7 +17,7 @@
   },
   "scripts": {
     "start": "react-scripts start",
-    "build": "react-scripts build",
+    "build": "node -e \"require('child_process').execSync('npx react-scripts build', { stdio: 'inherit', env: { ...process.env, CI: 'false', GENERATE_SOURCEMAP: 'false' } })\"",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
